@@ -1,0 +1,7 @@
+# This to connect to Github using SSH
+# In case of multiple Github account, then further modification would be needed
+# More details here: https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+Host github.com
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_ed25519
