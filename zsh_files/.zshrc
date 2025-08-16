@@ -41,13 +41,19 @@ ZSH_THEME="robbyrussell"
 # DISABLE_AUTO_TITLE="true"
 
 # Uncomment the following line to enable command auto-correction.
-# ENABLE_CORRECTION="true"
+# **** - Change by Debashis on 16Aug2025 - Start ****
+# Uncommented
+ENABLE_CORRECTION="true"
+# **** - Change by Debashis on 16Aug2025 - End ****
 
 # Uncomment the following line to display red dots whilst waiting for completion.
 # You can also set it to another string to have that shown instead of the default red dots.
 # e.g. COMPLETION_WAITING_DOTS="%F{yellow}waiting...%f"
 # Caution: this setting can cause issues with multiline prompts in zsh < 5.7.1 (see #5765)
-# COMPLETION_WAITING_DOTS="true"
+# **** - Change by Debashis on 16Aug2025 - Start ****
+# Uncommented
+COMPLETION_WAITING_DOTS="true"
+# **** - Change by Debashis on 16Aug2025 - End ****
 
 # Uncomment the following line if you want to disable marking untracked files
 # under VCS as dirty. This makes repository status check for large repositories
@@ -63,14 +69,28 @@ ZSH_THEME="robbyrussell"
 # HIST_STAMPS="mm/dd/yyyy"
 
 # Would you like to use another custom folder than $ZSH/custom?
+# **** - Change by Debashis on 16Aug2025 - Start ****
+# Adding my custome folder (keeping the following example as-is)
 # ZSH_CUSTOM=/path/to/new-custom-folder
+ZSH_CUSTOM=$HOME/.dotfiles/zsh_files/my_custom
+# **** - Change by Debashis on 16Aug2025 - End ****
 
 # Which plugins would you like to load?
 # Standard plugins can be found in $ZSH/plugins/
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git)
+
+# **** - Change by Debashis on 16Aug2025 - Start ****
+# Adding plugin "aliases", "alias-finder", "pyhthon", "vscode" and "sublime"
+# plugins=(git)
+plugins=(git aliases alias-finder python vscode sublime)
+# Set zstyle to enable the "alias-finder" for every single command
+zstyle ':omz:plugins:alias-finder' autoload yes # disabled by default
+zstyle ':omz:plugins:alias-finder' longer yes # disabled by default
+zstyle ':omz:plugins:alias-finder' exact yes # disabled by default
+zstyle ':omz:plugins:alias-finder' cheaper yes # disabled by default
+# **** - Change by Debashis on 16Aug2025 - End ****
 
 source $ZSH/oh-my-zsh.sh
 
